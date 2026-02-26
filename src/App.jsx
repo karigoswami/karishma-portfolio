@@ -67,7 +67,7 @@ function App() {
             </a>
 
             <a
-              href="https://github.com/karigoswami"
+              href="https://github.com/karigoswami/finalproject"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3 rounded-full border border-purple-500 text-purple-600 font-medium hover:bg-purple-500 hover:text-white transition duration-500"
